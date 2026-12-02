@@ -4,7 +4,7 @@ import { useStaggerReveal, useScrollReveal } from '../hooks/useScrollReveal';
 import styles from './Home.module.css';
 import heroImage from '../assets/hero_clark_frieren.png';
 import {
-  featuredProjects, aiToolsProjects, systemsProjects, learningProjects, hobbyProjects, spotlightMeta,
+  featuredProjects, aiToolsProjects, systemsProjects, learningProjects, writingProjects, hobbyProjects, spotlightMeta,
 } from '../data/projects';
 
 /* load Orbitron + Rajdhani for the HazardMons card */
@@ -93,6 +93,7 @@ const Home = () => {
   const aiToolsRef  = useStaggerReveal('reveal', 0.05);
   const systemsRef  = useStaggerReveal('reveal', 0.05);
   const learningRef = useStaggerReveal('reveal', 0.05);
+  const writingRef  = useStaggerReveal('reveal', 0.05);
   const hobbiesRef  = useStaggerReveal('reveal', 0.05);
   const workHeadRef = useScrollReveal('reveal');
 
@@ -105,7 +106,8 @@ const Home = () => {
   const categories = [
     { label: 'AI & Tools',              items: aiToolsProjects,  ref: aiToolsRef },
     { label: 'Systems & Engineering',   items: systemsProjects,  ref: systemsRef },
-    { label: 'Learning & Content',      items: learningProjects, ref: learningRef },
+    { label: 'Courses & Training',      items: learningProjects, ref: learningRef },
+    { label: 'Writing & Content',       items: writingProjects,  ref: writingRef },
     { label: 'Hobbies & Interests',     items: hobbyProjects,    ref: hobbiesRef },
   ];
   const filteredCategories = categories.map(c => ({ ...c, filtered: c.items.filter(p => matches(p.title, p.desc)) }));

@@ -1,5 +1,5 @@
 import {
-  featuredProjects, aiToolsProjects, systemsProjects, learningProjects, hobbyProjects, spotlightMeta,
+  featuredProjects, aiToolsProjects, systemsProjects, learningProjects, writingProjects, hobbyProjects, spotlightMeta,
 } from './projects';
 
 /* Everything the global Spotlight search can open. Each entry has a `title`, a `desc`, a
@@ -34,7 +34,8 @@ const raw = [
   ...asEntries(Object.values(spotlightMeta), 'Project'),
   ...asEntries(aiToolsProjects, 'AI & Tools'),
   ...asEntries(systemsProjects, 'Systems & Engineering'),
-  ...asEntries(learningProjects, 'Learning & Content'),
+  ...asEntries(learningProjects, 'Courses & Training'),
+  ...asEntries(writingProjects, 'Writing & Content'),
   ...asEntries(hobbyProjects, 'Hobbies'),
   ...asEntries(links, 'Link'),
 ];
