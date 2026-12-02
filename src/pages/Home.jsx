@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useStaggerReveal, useScrollReveal } from '../hooks/useScrollReveal';
 import styles from './Home.module.css';
-import heroImage from '../assets/hero_clark_frieren.png';
+import heroImage from '../assets/hero_clark_frieren.webp';
 import {
   featuredProjects, aiToolsProjects, systemsProjects, learningProjects, writingProjects, hobbyProjects, spotlightMeta,
 } from '../data/projects';

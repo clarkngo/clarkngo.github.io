@@ -2,10 +2,25 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <!-- Fallback icon; will be overridden below via Vite asset import -->
-    <link rel="icon" type="image/png" href="/vite.svg" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/favicon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Clark Ngo</title>
+    <title>Clark Ngo — Software Architect &amp; AI Engineer</title>
+    <meta name="description" content="Software architect, AI engineer, and educator. 30+ live projects on AI agents, system design, security, and teaching — built, shipped, and explained." />
+    <link rel="canonical" href="https://clarkngo.github.io/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Clark Ngo" />
+    <meta property="og:title" content="Clark Ngo — Software Architect &amp; AI Engineer" />
+    <meta property="og:description" content="I build things, ship them, and then explain how they work. 30+ live projects on AI agents, system design, security, and teaching." />
+    <meta property="og:url" content="https://clarkngo.github.io/" />
+    <meta property="og:image" content="https://clarkngo.github.io/og-image.jpg" />
+    <meta property="og:image:width" content="600" />
+    <meta property="og:image:height" content="600" />
+    <meta property="og:image:alt" content="Clark Ngo" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Clark Ngo — Software Architect &amp; AI Engineer" />
+    <meta name="twitter:description" content="I build things, ship them, and then explain how they work." />
+    <meta name="twitter:image" content="https://clarkngo.github.io/og-image.jpg" />
     <script>
       // Redirect legacy routes to external blogs site immediately (hash and path)
       (function () {
@@ -20,15 +35,6 @@
   </head>
   <body>
     <div id="root"></div>
-    <!-- Set favicon using Vite asset pipeline so PNG from src/assets works in dev and build -->
-    <script type="module">
-      import iconUrl from '/src/assets/mechanized_flame_wolf_head.png';
-      const link = document.querySelector('link[rel="icon"]') || document.createElement('link');
-      link.rel = 'icon';
-      link.type = 'image/png';
-      link.href = iconUrl;
-      if (!link.parentNode) document.head.appendChild(link);
-    </script>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
