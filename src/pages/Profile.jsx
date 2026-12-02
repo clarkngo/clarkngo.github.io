@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { useStaggerReveal } from '../hooks/useScrollReveal';
-import heroImage from '../assets/hero_clark_frieren.png';
+import heroImage from '../assets/hero_clark_frieren.webp';
 import styles from './Profile.module.css';
 
 const roleTags = ['Software Architect', 'AI Engineer', 'Educator', 'Coach'];

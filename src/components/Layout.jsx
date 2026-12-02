@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from 'react';
 import { Outlet, Link, useLocation } from 'react-router-dom';
 import styles from './Layout.module.css';
-import logo from '../assets/mechanized_flame_wolf_head.png';
+import logo from '../assets/mechanized_flame_wolf_head.webp';
 import SpotlightSearch from './SpotlightSearch';
 import MusicToggle from './MusicToggle';
 
