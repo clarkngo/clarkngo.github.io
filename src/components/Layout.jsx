@@ -9,6 +9,7 @@ import MusicToggle from './MusicToggle';
    so the nav doesn't sprawl across 13 items. */
 const navLinks = [
   { to: '/profile', label: 'Profile' },
+  { to: '/map',     label: 'Map' },
 ];
 
 const navGroups = [
