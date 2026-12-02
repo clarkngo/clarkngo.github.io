@@ -18,9 +18,10 @@ const pages = [
 ];
 
 const links = [
+  { href: 'https://clarkngo.github.io/experience-vault/', title: 'Experience Vault', desc: 'Interview story library: STAR-format behavioral and technical answers.', keywords: 'interview star behavioral stories career' },
   { href: 'https://clarkngo.github.io/courses/',    title: 'Courses',  desc: 'Course catalog: master AI, web development, data science, and more, built for complete beginners.' },
   { href: 'https://clarkngo.github.io/concepts/',   title: 'Concepts', desc: 'Visual-first technical guides.' },
-  { href: 'https://clarkngo.github.io/commands',    title: 'Commands', desc: 'Command lookup.' },
+  { href: 'https://clarkngo.github.io/commands/',    title: 'Commands', desc: 'Command lookup.' },
   { href: 'https://clarkngo.github.io/badges/',     title: 'Badges',   desc: 'Digital badges and certifications.' },
   { href: 'https://clarkngo.github.io/deconstruct/', title: 'Deconstruct', desc: 'Dense technical ideas, rebuilt from first principles in plain language.' },
 ];

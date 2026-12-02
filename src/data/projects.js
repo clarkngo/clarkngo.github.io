@@ -21,10 +21,10 @@ export const featuredProjects = [
 ];
 
 export const aiToolsProjects = [
-  { title: 'AI Hub',              desc: 'A hub for AI projects and resources.',                              href: 'https://clarkngo.github.io/AI-Hub',                  cta: 'View Project' },
+  { title: 'AI Hub',              desc: 'A hub for AI projects and resources.',                              href: 'https://clarkngo.github.io/AI-Hub/',                  cta: 'View Project' },
   { title: 'Applied AI Field Guide', desc: 'A practical field guide to using AI with good judgment in real business and teaching work.', href: 'https://clarkngo.github.io/applied-ai-field-guide/', cta: 'View Guide' },
   { title: 'AI Educator Showcase',desc: 'A curated flip-card tour of my sites and tools, framed for educators exploring what\'s possible with AI.', href: 'https://clarkngo.github.io/ai-educator-showcase/', cta: 'View Showcase' },
-  { title: 'Prompt Builder',      desc: 'Build, refine, and manage effective prompts.',                      href: 'https://clarkngo.github.io/prompt-builder',          cta: 'View Project' },
+  { title: 'Prompt Builder',      desc: 'Build, refine, and manage effective prompts.',                      href: 'https://clarkngo.github.io/prompt-builder/',          cta: 'View Project' },
   { title: 'Agent Development',   desc: 'A project on agent development.',                                   href: 'https://clarkngo.github.io/agent-development/',      cta: 'View Project' },
   { title: 'The Harness Era',    desc: 'A plain-language tour of how chatbots became agents — and why the model is only half the product.', href: 'https://clarkngo.github.io/the-harness-era/', cta: 'View Project' },
   { title: 'Agentic Blueprints', desc: 'Design patterns and blueprints for building agentic AI systems.',   href: 'https://clarkngo.github.io/agentic-blueprints/',     cta: 'View Project' },
@@ -36,7 +36,7 @@ export const aiToolsProjects = [
 ];
 
 export const systemsProjects = [
-  { title: 'Microservices',      desc: 'Exploring the world of microservices architecture.',        href: 'https://clarkngo.github.io/microservices',       cta: 'View Project' },
+  { title: 'Microservices',      desc: 'Exploring the world of microservices architecture.',        href: 'https://clarkngo.github.io/microservices/',       cta: 'View Project' },
   { title: 'System Design Field Training', desc: 'Learn system design by living through it — 10 interactive incidents based on real postmortems from GitHub, AWS, Cloudflare, and more.', href: 'https://clarkngo.github.io/system-design-field-training/', cta: 'Start Training' },
   { title: 'Tells',              desc: 'Pattern recognition for tech interviews: train the first 30 seconds of a DSA or system design problem — spot the tell, name the pattern.', href: 'https://clarkngo.github.io/tells/', cta: 'Start Drilling' },
   { title: 'How Systems Work',   desc: 'Interactive architecture diagrams — trace each request step by step through systems like a RAG AI application.', href: 'https://clarkngo.github.io/how-systems-work/', cta: 'Explore Diagrams' },
@@ -44,7 +44,6 @@ export const systemsProjects = [
   { title: 'Cauldron Control',   desc: 'A browser game that teaches operational technology (OT) security through potion brewing: the dashboard is a view, not the truth.', href: 'https://clarkngo.github.io/cauldron-control/', cta: 'Play Game' },
   { title: 'Py-Threat-Atlas',    desc: 'Threat models as code with OWASP pytm across traditional, cloud, AI, and agentic systems.', href: 'https://clarkngo.github.io/py-threat-atlas/', cta: 'View Atlas' },
   { title: 'Change Radar',       desc: 'Correlate alerts with recent deploys, config changes, and feature-flag flips — inspired by the change-tracking app I built features for at eBay.', href: 'https://clarkngo.github.io/change-radar/', cta: 'View Project' },
-  { title: 'Paper Explained',    desc: 'Explaining complex research papers in plain language.',     href: 'https://clarkngo.github.io/paper-explained',     cta: 'View Project' },
 ];
 
 export const learningProjects = [
@@ -61,14 +60,14 @@ export const learningProjects = [
   { title: 'Thought Engine',    desc: 'Articles on AI infrastructure, agentic systems, higher education, and the architecture underneath them.', href: 'https://clarkngo.github.io/thought-engine/', cta: 'Read Articles' },
   { title: 'Wok & Talk',        desc: 'Learn restaurant Mandarin by eating your way through Chinese restaurants.', href: 'https://clarkngo.github.io/wok-and-talk/', cta: 'View Project' },
   { title: 'MathMatrix AI',     desc: 'A 10-module, AI-assisted interactive course on the math behind data science: linear algebra, calculus, probability, and optimization.', href: 'https://clarkngo.github.io/math-matrix-ai/', cta: 'View Course' },
-  { title: 'Volleyball CV Lab', desc: 'Research notes for a volleyball computer vision project: meetings, candidate rules, vision models, and datasets.', href: 'https://clarkngo.github.io/volleyball-cv-lab/', cta: 'Read Notes' },
+  { title: 'Paper Explained',    desc: 'Explaining complex research papers in plain language.',     href: 'https://clarkngo.github.io/paper-explained/',     cta: 'View Project' },
   { title: 'Orbit',             desc: 'A learning map where topics are suns and subtopics orbit them. Master a node to light the path outward.', href: 'https://clarkngo.github.io/orbit/', cta: 'Explore the Map' },
 ];
 
 export const hobbyProjects = [
-  { title: 'Volleyball',   desc: 'A site dedicated to volleyball, my favorite sport.',  href: 'https://clarkngo.github.io/volleyball',   cta: 'View Project' },
+  { title: 'Volleyball',   desc: 'A site dedicated to volleyball, my favorite sport.',  href: 'https://clarkngo.github.io/volleyball/',   cta: 'View Project' },
   { title: 'Volleyball CV Lab', desc: 'Research notes for a volleyball computer vision project: ball tracking, line calls, and what an ordinary camera can measure.', href: 'https://clarkngo.github.io/volleyball-cv-lab/', cta: 'View Notes' },
-  { title: 'Board Games',  desc: 'A personal collection and review of board games.',    href: 'https://clarkngo.github.io/board-games',  cta: 'View Project' },
+  { title: 'Board Games',  desc: 'A personal collection and review of board games.',    href: 'https://clarkngo.github.io/board-games/',  cta: 'View Project' },
   { title: 'Workouts',     desc: 'A floor reference for cable walks, plyometrics, foam rolling, explosiveness, medicine-ball hip work, and kettlebells.', href: 'https://clarkngo.github.io/workouts/', cta: 'View Project' },
   { title: 'Wild Rift Tactics', desc: 'Wild Rift Baron lane matchups: counters, trading patterns, and laning tips.', href: 'https://clarkngo.github.io/wild-rift-tactics/', cta: 'View Matchups' },
 ];
@@ -79,7 +78,7 @@ export const spotlightMeta = {
   physicalAi:  { href: 'https://clarkngo.github.io/physical-ai/', title: 'Physical AI',            desc: 'Where intelligence meets the physical world — autonomous systems, maritime robotics, ROS, simulators, and research at the edge of embodied AI.' },
   hazardMons:  { href: 'https://clarkngo.github.io/hazard-mons/', title: 'HazardMons',              desc: 'Capture. Mutate. Survive. A survival-horror twist on the Pokémon universe — specimen classifications, phase logs, and the full game design breakdown.' },
   oratorLab:   { href: 'https://clarkngo.github.io/orator-lab/', title: 'Orator Lab',               desc: 'Refine your rhetoric, sharpen your delivery. An AI-powered speech coach that dissects your words, maps rhetorical friction points, and hands you back a better speaker.' },
-  lifeWare:    { href: 'https://clarkngo.github.io/life-ware', title: 'LifeWare',                 desc: 'A digital sanctuary for analytical thinkers — mental models, lifestyle frameworks, reflective journals, and wisdom distilled from unexpected places. Slow down. Think deeper.' },
+  lifeWare:    { href: 'https://clarkngo.github.io/life-ware/', title: 'LifeWare',                 desc: 'A digital sanctuary for analytical thinkers — mental models, lifestyle frameworks, reflective journals, and wisdom distilled from unexpected places. Slow down. Think deeper.' },
   forwardGame: { href: 'https://clarkngo.github.io/forward-deployed-game-web/', title: 'Forward Deployed Game',    desc: 'A forward-deployed engineering playground — rapid prototypes, tactical builds, and web-based game experiments shipped straight from the field.' },
   monolith:    { href: 'https://clarkngo.github.io/legacy-of-the-monolith-web/', title: 'Legacy of the Monolith',   desc: 'An epic descent into ancient ruins — uncover the secrets of a fallen civilization, awaken the monolith, and claim the legacy carved in stone.' },
   sysRpg:      { href: 'https://clarkngo.github.io/sysdesign-rpg/', title: 'System Design RPG',        desc: 'A turn-based RPG that teaches system design — build architecture, battle scaling bosses, and level up your skills as an engineer.' },

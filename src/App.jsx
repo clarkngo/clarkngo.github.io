@@ -3,7 +3,6 @@ import { useEffect } from 'react';
 import Layout from './components/Layout';
 import Home from './pages/Home';
 import Professional from './pages/Professional';
-import Courses from './pages/Courses';
 import Proposal from './pages/Proposal';
 import Volunteer from './pages/Volunteer';
 import Workshops from './pages/Workshops';
@@ -32,6 +31,13 @@ const ResearchRedirect = () => {
   return null;
 };
 
+const CoursesRedirect = () => {
+  useEffect(() => {
+    window.location.href = 'https://clarkngo.github.io/courses/';
+  }, []);
+  return null;
+};
+
 const MaritimeRedirect = () => {
   useEffect(() => {
     window.location.href = 'https://clarkngo.github.io/maritime/';
@@ -48,7 +54,7 @@ const router = createHashRouter([
       { path: 'professional', element: <Professional /> },
       { path: 'profile', element: <Profile /> },
       { path: 'blogs', element: <BlogsRedirect /> },
-      { path: 'courses', element: <Courses /> },
+      { path: 'courses', element: <CoursesRedirect /> },
       { path: 'research', element: <ResearchRedirect /> },
       { path: 'mentor', element: <Mentor /> },
       { path: 'proposal', element: <Proposal /> },
