@@ -25,7 +25,7 @@ export const aiToolsProjects = [
   { title: 'Applied AI Field Guide', desc: 'A practical field guide to using AI with good judgment in real business and teaching work.', href: 'https://clarkngo.github.io/applied-ai-field-guide/', cta: 'View Guide' },
   { title: 'AI Educator Showcase',desc: 'A curated flip-card tour of my sites and tools, framed for educators exploring what\'s possible with AI.', href: 'https://clarkngo.github.io/ai-educator-showcase/', cta: 'View Showcase' },
   { title: 'Prompt Builder',      desc: 'Build, refine, and manage effective prompts.',                      href: 'https://clarkngo.github.io/prompt-builder/',          cta: 'View Project' },
-  { title: 'Agent Development',   desc: 'A project on agent development.',                                   href: 'https://clarkngo.github.io/agent-development/',      cta: 'View Project' },
+  { title: 'Agent Development',   desc: 'Twelve step-by-step Google ADK walkthroughs, from a first greeting agent to looping multi-agent pipelines, plus A2A, MCP, and AWS Strands experiments.', href: 'https://clarkngo.github.io/agent-development/', cta: 'View Examples' },
   { title: 'The Harness Era',    desc: 'A plain-language tour of how chatbots became agents — and why the model is only half the product.', href: 'https://clarkngo.github.io/the-harness-era/', cta: 'View Project' },
   { title: 'Agentic Blueprints', desc: 'Design patterns and blueprints for building agentic AI systems.',   href: 'https://clarkngo.github.io/agentic-blueprints/',     cta: 'View Project' },
   { title: 'Vibe Coding',         desc: 'Exploring vibe coding workflows and experiments.',                  href: 'https://clarkngo.github.io/vibe-coding/',            cta: 'View Project' },
@@ -54,6 +54,7 @@ export const learningProjects = [
   { title: 'Wok & Talk',        desc: 'Learn restaurant Mandarin by eating your way through Chinese restaurants.', href: 'https://clarkngo.github.io/wok-and-talk/', cta: 'View Project' },
   { title: 'Project Sentinel',  desc: 'Scenario drills on police AI use — judge whether each field decision is authorized, needs escalation, or violates federal, Washington State, and Seattle policy.', href: 'https://clarkngo.github.io/project-sentinel/', cta: 'Start Training' },
   { title: 'First Responders',  desc: 'Duty Board — a curated resource hub for fire, EMS, and police: training, wellness support, field standards, and agency directories.', href: 'https://clarkngo.github.io/first-responders/', cta: 'View Duty Board' },
+  { title: 'Tuklas',            desc: 'Mentorship platform: book 1:1 sessions or group workshops with CityU graduate students and faculty, with AI-powered matching. Tuklas means "discover" in Filipino.', href: 'https://clarkngo.github.io/tuklas/', cta: 'Find a Mentor' },
 ];
 
 export const writingProjects = [
@@ -61,7 +62,6 @@ export const writingProjects = [
   { title: 'My Learning Notes',  desc: 'Personal learning notes and write-ups on tech topics.',    href: 'https://clarkngo.github.io/my-learning-notes/',  cta: 'View Notes' },
   { title: 'Thought Engine',    desc: 'Articles on AI infrastructure, agentic systems, higher education, and the architecture underneath them.', href: 'https://clarkngo.github.io/thought-engine/', cta: 'Read Articles' },
   { title: 'Paper Explained',    desc: 'Explaining complex research papers in plain language.',     href: 'https://clarkngo.github.io/paper-explained/',     cta: 'View Project' },
-  { title: 'Tuklas',             desc: 'A project for Tuklas, which means discovery.',             href: 'https://clarkngo.github.io/tuklas/',             cta: 'View Project' },
   { title: 'Infographics',      desc: 'Visual storytelling through data-driven infographics.',      href: 'https://clarkngo.github.io/infographics/',      cta: 'View Project' },
   { title: 'Presentations',     desc: 'Slide decks and talks on tech topics.',                     href: 'https://clarkngo.github.io/presentations/',     cta: 'View Project' },
   { title: 'Ebooks',            desc: 'Original fiction. Pick a title and read it online, no signup required.', href: 'https://clarkngo.github.io/ebooks/', cta: 'View Shelf' },
