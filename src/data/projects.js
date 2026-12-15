@@ -23,6 +23,7 @@ export const featuredProjects = [
 export const aiToolsProjects = [
   { title: 'AI Hub',              desc: 'A hub for AI projects and resources.',                              href: 'https://clarkngo.github.io/AI-Hub/',                  cta: 'View Project' },
   { title: 'Applied AI Field Guide', desc: 'A practical field guide to using AI with good judgment in real business and teaching work.', href: 'https://clarkngo.github.io/applied-ai-field-guide/', cta: 'View Guide' },
+  { title: 'judgment-sim', desc: 'A flight simulator for workplace judgment: play the hard moments at work, from an AI demo going wrong to a 2 am page, as a timed team chat, then see how an expert would have handled them.', href: 'https://clarkngo.github.io/judgment-sim/', cta: 'Play a Scenario' },
   { title: 'AI Educator Showcase',desc: 'A curated flip-card tour of my sites and tools, framed for educators exploring what\'s possible with AI.', href: 'https://clarkngo.github.io/ai-educator-showcase/', cta: 'View Showcase' },
   { title: 'Prompt Builder',      desc: 'Build, refine, and manage effective prompts.',                      href: 'https://clarkngo.github.io/prompt-builder/',          cta: 'View Project' },
   { title: 'Agent Development',   desc: 'Twelve step-by-step Google ADK walkthroughs, from a first greeting agent to looping multi-agent pipelines, plus A2A, MCP, and AWS Strands experiments.', href: 'https://clarkngo.github.io/agent-development/', cta: 'View Examples' },
