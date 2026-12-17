@@ -73,6 +73,7 @@ export const hobbyProjects = [
   { title: 'Volleyball CV Lab', desc: 'Research notes for a volleyball computer vision project: ball tracking, line calls, and what an ordinary camera can measure.', href: 'https://clarkngo.github.io/volleyball-cv-lab/', cta: 'View Notes' },
   { title: 'DJ Jason Clark', desc: 'My DJ site: mixes, crates, and curated YouTube Music playlists built from the songs I actually play out.', href: 'https://clarkngo.github.io/djjasonclark/', cta: 'Visit Site' },
   { title: 'Board Games',  desc: 'A personal collection and review of board games.',    href: 'https://clarkngo.github.io/board-games/',  cta: 'View Project' },
+  { title: 'The Shelf',    desc: 'Games, TV, movies and anime I really loved, from Breath of Fire and Final Fantasy VII to Rurouni Kenshin.', href: 'https://clarkngo.github.io/the-shelf/', cta: 'Browse the Shelf' },
   { title: 'Workouts',     desc: 'A floor reference for cable walks, plyometrics, foam rolling, explosiveness, medicine-ball hip work, and kettlebells.', href: 'https://clarkngo.github.io/workouts/', cta: 'View Project' },
   { title: 'Wild Rift Tactics', desc: 'Wild Rift Baron lane matchups: counters, trading patterns, and laning tips.', href: 'https://clarkngo.github.io/wild-rift-tactics/', cta: 'View Matchups' },
 ];
