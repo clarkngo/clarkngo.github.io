@@ -77,6 +77,7 @@ export const hobbyProjects = [
   { title: 'The Shelf',    desc: 'Games, TV, movies and anime I really loved, from Breath of Fire and Final Fantasy VII to Rurouni Kenshin.', href: 'https://clarkngo.github.io/the-shelf/', cta: 'Browse the Shelf' },
   { title: 'Workouts',     desc: 'A floor reference for cable walks, plyometrics, foam rolling, explosiveness, medicine-ball hip work, and kettlebells.', href: 'https://clarkngo.github.io/workouts/', cta: 'View Project' },
   { title: 'Wild Rift Tactics', desc: 'Wild Rift Baron lane matchups: counters, trading patterns, and laning tips.', href: 'https://clarkngo.github.io/wild-rift-tactics/', cta: 'View Matchups' },
+  { title: 'Little Landmarks', desc: 'Cozy scroll-through 3D days out at real places: the Space Needle and Pike Place Market so far, with Bonsai the Rottweiler pup along for every trip.', href: 'https://clarkngo.github.io/little-landmarks/', cta: 'Visit Site' },
   { title: 'Save Point',   desc: 'Mental health and gaming: game suggestions by mood with content notes, healthy play habits, con survival tips, and crisis resources. Inspired by my volunteering with Take This at PAX.', href: 'https://clarkngo.github.io/save-point/', cta: 'Visit Site' },
 ];
 
