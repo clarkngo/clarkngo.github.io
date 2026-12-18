@@ -372,6 +372,19 @@ export const journey = [
     note: 'You are here. Next node: whatever you start building.', from: ['site'] },
 ];
 
+/* The AI Fluency Framework's four competencies, each shown through how this page was built.
+   Keep the examples to things that actually happened. */
+export const aiFluency = [
+  { id: 'delegation', name: 'Delegation', means: 'Deciding what work to do with AI vs. yourself',
+    here: 'AI pulled the creation dates of 256 repos from GitHub and drafted the layout code. I kept the calls that are mine to make: what the page is for and which outcomes matter.' },
+  { id: 'description', name: 'Description', means: 'Communicating effectively with AI systems',
+    here: 'The brief was one paragraph: nodes with labels, showing how it started and how projects matured, led to new apps, or stopped and pivoted. Goal and outcomes, not implementation.' },
+  { id: 'discernment', name: 'Discernment', means: 'Evaluating AI outputs critically',
+    here: 'Dates come straight from GitHub. Which project grew out of which was inferred from names and timing, so those links were flagged as guesses to review, not presented as fact.' },
+  { id: 'diligence', name: 'Diligence', means: 'Ensuring responsible AI collaboration',
+    here: 'Private and personal repos stay off the page, it was checked on desktop and phone before shipping, and the commit credits the AI co-author.' },
+];
+
 export const linkFor = (n) => n.href || `https://github.com/clarkngo/${n.repo || n.id}`;
 
 /* As of 2026-12-17: public, non-fork repos on github.com/clarkngo. */
