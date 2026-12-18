@@ -10,6 +10,7 @@ import MusicToggle from './MusicToggle';
 const navLinks = [
   { to: '/profile', label: 'Profile' },
   { to: '/map',     label: 'Map' },
+  { to: '/journey', label: 'Journey' },
 ];
 
 const navGroups = [

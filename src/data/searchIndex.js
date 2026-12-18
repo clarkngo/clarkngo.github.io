@@ -10,6 +10,7 @@ import {
 const pages = [
   { to: '/profile',      title: 'Profile',      desc: 'Bio, impact highlights, and links to my professional, research, volunteer, and mentoring work.', keywords: 'about me resume cv recruiter linkedin github contact email' },
   { to: '/map',          title: 'Map',          desc: 'Every project as a star map: realms, clusters, and links. Hover to explore, click to open.', keywords: 'graph galaxy constellation explore visual navigation' },
+  { to: '/journey',      title: 'Journey',      desc: 'How it all started: every project since 2018 as a timeline of nodes that grew, spawned new apps, pivoted, or stopped.', keywords: 'timeline history progress start building story how did you build this growth pivot lineage' },
   { to: '/professional', title: 'Professional', desc: 'Work history, roles, and validated experience.', keywords: 'experience resume ebay spring microservices elasticsearch opensearch servicenow control center on-call worldwide american city university of seattle liberty paper codeday rag' },
   { to: '/research',     title: 'Research',     desc: 'Publications, presentations, and academic projects.', keywords: 'papers publications academic' },
   { to: '/volunteer',    title: 'Volunteer',    desc: 'Community work, coaching, and outreach activities.', keywords: 'volleyball basketball coach codeday empower youth network mentor' },
