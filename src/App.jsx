@@ -9,6 +9,7 @@ import Workshops from './pages/Workshops';
 import Profile from './pages/Profile';
 import Mentor from './pages/Mentor';
 import MapPage from './pages/Map';
+import Journey from './pages/Journey';
 
 const BlogsRedirect = () => {
   useEffect(() => {
@@ -62,6 +63,7 @@ const router = createHashRouter([
       { path: 'volunteer', element: <Volunteer /> },
       { path: 'workshops', element: <Workshops /> },
       { path: 'map', element: <MapPage /> },
+      { path: 'journey', element: <Journey /> },
       { path: 'notes', element: <NotesRedirect /> },
       { path: 'maritime', element: <MaritimeRedirect /> },
     ],
