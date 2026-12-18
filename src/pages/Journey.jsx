@@ -1,6 +1,6 @@
 import { useMemo, useRef, useState, useEffect, useCallback } from 'react';
 import { Link } from 'react-router-dom';
-import { journey, lanes, statuses, eras, linkFor, totalRepos } from '../data/journey';
+import { journey, lanes, statuses, eras, linkFor, totalRepos, aiFluency } from '../data/journey';
 import styles from './Journey.module.css';
 
 /* Layout: x is time (months, widened where a month is busy), y is the lane. Inside a lane,
@@ -425,6 +425,24 @@ const Journey = () => {
                   <button key={id} type="button" className={styles.rel} onClick={() => select(id, { scroll: true })}>{byId.get(id).title}</button>
                 ))}
               </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className={styles.fluency} aria-labelledby="fluency-h">
+        <h2 id="fluency-h" className={styles.h2}>Building with AI: the 4Ds</h2>
+        <p className={styles.fluencyLede}>
+          Many of the recent nodes, this page included, were built with AI. The AI Fluency Framework names four competencies that
+          make that work. Here is each one, shown through how this page was made.
+        </p>
+        <div className={styles.fluencyGrid}>
+          {aiFluency.map((d) => (
+            <article key={d.id} className={styles.fluencyCard}>
+              <span className={styles.fluencyD} aria-hidden="true">D</span>
+              <h3>{d.name}</h3>
+              <p className={styles.fluencyMeans}>{d.means}</p>
+              <p className={styles.fluencyHere}><span>On this page</span>{d.here}</p>
             </article>
           ))}
         </div>

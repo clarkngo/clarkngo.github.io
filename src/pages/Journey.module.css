@@ -314,6 +314,7 @@
 /* ── chapters & patterns ─────────────── */
 .chapters,
 .patterns,
+.fluency,
 .closing {
   max-width: var(--max-width);
   margin: 0 auto;
@@ -370,6 +371,55 @@
 .pattern p { margin-top: 0.35rem; font-size: 0.9rem; line-height: 1.55; color: #cbd5e1; }
 .exampleRow { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.8rem; }
 
+.fluencyLede {
+  margin: -0.4rem 0 1.2rem;
+  max-width: 44rem;
+  line-height: 1.6;
+  color: #cbd5e1;
+}
+.fluencyGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+.fluencyCard {
+  position: relative;
+  padding: 1.2rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: rgba(15, 23, 42, 0.55);
+  overflow: hidden;
+}
+.fluencyD {
+  position: absolute;
+  top: -0.9rem;
+  right: 0.4rem;
+  font-size: 5.5rem;
+  font-weight: 800;
+  line-height: 1;
+  color: rgba(165, 180, 252, 0.08);
+  pointer-events: none;
+}
+.fluencyCard h3 { font-size: 1.1rem; color: #fff; }
+.fluencyMeans { margin-top: 0.25rem; font-size: 0.85rem; font-weight: 600; color: #a5b4fc; }
+.fluencyHere {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: #cbd5e1;
+}
+.fluencyHere span {
+  display: block;
+  margin-bottom: 0.2rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #64748b;
+}
+
 .closing { padding-bottom: 5rem; }
 .closingTitle {
   font-size: clamp(1.6rem, 3.4vw, 2.4rem);
@@ -401,7 +451,7 @@
 
 @media (max-width: 900px) {
   .eraList { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .patternGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .patternGrid, .fluencyGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 600px) {
@@ -410,8 +460,8 @@
   .graphSection { padding: 0.5rem 0.75rem 0; }
   .laneLabels { width: 112px; }
   .laneLabel { font-size: 0.62rem; padding-left: 0.6rem; padding-right: 1.2rem; line-height: 1.2; }
-  .chapters, .patterns, .closing { padding-left: 1.25rem; padding-right: 1.25rem; }
-  .eraList, .patternGrid { grid-template-columns: 1fr; }
+  .chapters, .patterns, .fluency, .closing { padding-left: 1.25rem; padding-right: 1.25rem; }
+  .eraList, .patternGrid, .fluencyGrid { grid-template-columns: 1fr; }
 }
 
 @media (prefers-reduced-motion: reduce) {
