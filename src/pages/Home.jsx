@@ -149,6 +149,7 @@ const Home = () => {
             <div className={styles.heroCtas}>
               <a href="https://github.com/clarkngo" target="_blank" rel="noopener noreferrer" className={styles.ctaPrimary}>GitHub ↗</a>
               <a href="https://clarkngo.github.io/playground/" target="_blank" rel="noopener noreferrer" className={styles.ctaSecondary}>Playground ↗</a>
+              <Link to="/journey" className={styles.ctaSecondary}>How I got here →</Link>
             </div>
           </div>
 
