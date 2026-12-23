@@ -62,7 +62,6 @@ export const learningProjects = [
 export const writingProjects = [
   { title: 'The Briefing Room',  desc: 'Curated insights, analyses, and strategic content.',        href: 'https://clarkngo.github.io/the-briefing-room/',  cta: 'View Project' },
   { title: 'My Learning Notes',  desc: 'Personal learning notes and write-ups on tech topics.',    href: 'https://clarkngo.github.io/my-learning-notes/',  cta: 'View Notes' },
-  { title: 'Volleyball Highlights', desc: 'My highlight reel, manga style: 200+ game clips from 2023 on, sorted into spikes, sets, blocks and digs, searchable by teammate or date, and synced daily from my YouTube playlist.', href: 'https://clarkngo.github.io/volleyball-highlights/', cta: 'Watch the Reel' },
   { title: 'Thought Engine',    desc: 'Articles on AI infrastructure, agentic systems, higher education, and the architecture underneath them.', href: 'https://clarkngo.github.io/thought-engine/', cta: 'Read Articles' },
   { title: 'Paper Explained',    desc: 'Explaining complex research papers in plain language.',     href: 'https://clarkngo.github.io/paper-explained/',     cta: 'View Project' },
   { title: 'Infographics',      desc: 'Visual storytelling through data-driven infographics.',      href: 'https://clarkngo.github.io/infographics/',      cta: 'View Project' },
@@ -73,6 +72,7 @@ export const writingProjects = [
 export const hobbyProjects = [
   { title: 'Volleyball',   desc: 'A site dedicated to volleyball, my favorite sport.',  href: 'https://clarkngo.github.io/volleyball/',   cta: 'View Project' },
   { title: 'Volleyball CV Lab', desc: 'Research notes for a volleyball computer vision project: ball tracking, line calls, and what an ordinary camera can measure.', href: 'https://clarkngo.github.io/volleyball-cv-lab/', cta: 'View Notes' },
+  { title: 'Volleyball Highlights', desc: 'My highlight reel, manga style: 200+ game clips from 2023 on, sorted into spikes, sets, blocks and digs, searchable by teammate or date, and synced daily from my YouTube playlist.', href: 'https://clarkngo.github.io/volleyball-highlights/', cta: 'Watch the Reel' },
   { title: 'DJ Jason Clark', desc: 'My DJ site: mixes, crates, and curated YouTube Music playlists built from the songs I actually play out.', href: 'https://clarkngo.github.io/djjasonclark/', cta: 'Visit Site' },
   { title: 'Board Games',  desc: 'A personal collection and review of board games.',    href: 'https://clarkngo.github.io/board-games/',  cta: 'View Project' },
   { title: 'The Shelf',    desc: 'Games, TV, movies and anime I really loved, from Breath of Fire and Final Fantasy VII to Rurouni Kenshin.', href: 'https://clarkngo.github.io/the-shelf/', cta: 'Browse the Shelf' },
