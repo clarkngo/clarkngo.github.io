@@ -370,6 +370,8 @@ export const journey = [
     note: 'Practise the hard moments at work before they happen. A prototype.' },
   { id: 'journey', lane: 'hubs', date: '2026-12-17', status: 'new', title: 'This page', href: '#/journey',
     note: 'You are here. Next node: whatever you start building.', from: ['site'] },
+  { id: 'animation-styles', lane: 'play', date: '2026-12-23', status: 'new', title: 'Animation Styles', href: site('animation-styles'),
+    note: 'Ten prototypes, ten animation styles, each one remixing an older project: woodblock GARCH waves, clay dim sum, a Lithoi anime opening.', from: ['garch', 'wok-and-talk', 'lithos', 'agent-poison', 'harness-era'] },
 ];
 
 /* The AI Fluency Framework's four competencies, each shown through how this page was built.
