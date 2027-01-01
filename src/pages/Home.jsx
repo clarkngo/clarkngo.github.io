@@ -4,7 +4,7 @@ import { useStaggerReveal, useScrollReveal } from '../hooks/useScrollReveal';
 import styles from './Home.module.css';
 import heroImage from '../assets/hero_clark_frieren.webp';
 import {
-  featuredProjects, aiToolsProjects, systemsProjects, learningProjects, writingProjects, hobbyProjects, spotlightMeta,
+  featuredProjects, aiToolsProjects, systemsProjects, learningProjects, writingProjects, hobbyProjects, spotlightMeta, recentProjects,
 } from '../data/projects';
 
 /* load Orbitron + Rajdhani for the HazardMons card */
@@ -86,6 +86,26 @@ const ParticleCanvas = () => {
   }, []);
 
   return <canvas ref={canvasRef} className={styles.particles} aria-hidden="true" />;
+};
+
+const recent = recentProjects(6);
+
+/* `added` is a plain calendar day, so format it in UTC to keep it from shifting a day back */
+const formatAdded = (added) => new Date(added).toLocaleDateString('en-US', {
+  month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC',
+});
+
+const RecentCard = ({ title, desc, href, to, added }) => {
+  const body = (
+    <>
+      <time dateTime={added} className={styles.recentDate}>{formatAdded(added)}</time>
+      <h4 className={styles.recentTitle}>{title}</h4>
+      <p className={styles.recentDesc}>{desc}</p>
+    </>
+  );
+  return to
+    ? <Link to={to} className={styles.recentCard}>{body}</Link>
+    : <a href={href} target="_blank" rel="noopener noreferrer" className={styles.recentCard}>{body}</a>;
 };
 
 /* ── Component ── */
@@ -198,6 +218,16 @@ const Home = () => {
 
           {totalMatches === 0 && (
             <p className={styles.noResults}>No projects match "{query}".</p>
+          )}
+
+          {/* Hidden while searching: the same projects already show up in their own sections */}
+          {!q && (
+            <div className={styles.recentGroup}>
+              <h3 className={styles.categoryLabel}>Recently added</h3>
+              <div className={styles.recentGrid}>
+                {recent.map((p) => <RecentCard key={p.title} {...p} />)}
+              </div>
+            </div>
           )}
 
           <div className={styles.featuredGrid}>
