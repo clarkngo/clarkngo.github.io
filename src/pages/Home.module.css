@@ -314,6 +314,70 @@
   padding: 2rem 0;
 }
 
+/* ─── Recently added ─── */
+.recentGroup {
+  margin-bottom: 2.75rem;
+}
+
+.recentGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.recentCard {
+  display: block;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+  padding: 1.1rem 1.25rem;
+  text-decoration: none;
+  transition: transform var(--ease-base), box-shadow var(--ease-base), border-color var(--ease-base);
+}
+
+.recentCard:hover,
+.recentCard:focus-visible {
+  transform: translateY(-3px);
+  box-shadow: var(--card-shadow);
+  border-color: rgba(106, 17, 203, 0.3);
+}
+
+.recentDate {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--purple-core);
+}
+
+.recentTitle {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin: 0.2rem 0 0.3rem;
+}
+
+.recentDesc {
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: var(--gray-500);
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+}
+
+@media (max-width: 900px) {
+  .recentGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .recentGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* ─── Featured Grid ─── */
 .featuredGrid {
   display: grid;
