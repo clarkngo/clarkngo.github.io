@@ -54,6 +54,7 @@ export const systemsProjects = [
 ];
 
 export const learningProjects = [
+  { title: 'Made Work', desc: 'You are a customer\'s letter about a missing teapot lid. Get yourself answered in the same office in eight different years, from an 1850 counting house to an office with AI agents, and see who did the work and who was left out. The people are invented, and the history has sources.', href: 'https://clarkngo.github.io/made-work/', added: '2027-01-02', cta: 'Be the Letter' },
   { title: 'Made History', desc: 'Walk through nine real places in US history and the land before it, from Cahokia around 1100 to Mission Control in 1969. Talk to invented people based on documented lives, and follow every fact to its source.', href: 'https://clarkngo.github.io/made-history/', added: '2027-01-02', cta: 'Start Walking' },
   { title: 'Guided Readings',    desc: 'Interactive companions for working through a book alongside the text — not instead of it.', href: 'https://clarkngo.github.io/guided-readings/', added: '2026-08-19', cta: 'View Project' },
   { title: 'Color Communication', desc: 'A private, in-browser assessment of your communication blend, plus practice shaping the same message for blue, green, yellow, and red preferences.', href: 'https://clarkngo.github.io/color-communication/', added: '2026-09-24', cta: 'View Project' },
