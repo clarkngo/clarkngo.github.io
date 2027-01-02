@@ -67,6 +67,7 @@ export const learningProjects = [
 
 export const writingProjects = [
   { title: 'The Briefing Room',  desc: 'Curated insights, analyses, and strategic content.',        href: 'https://clarkngo.github.io/the-briefing-room/', added: '2026-01-15',  cta: 'View Project' },
+  { title: 'Clark\'s Garden', desc: 'Linked notes on 20 of my projects and the ideas they share, with a graph that shows how everything connects.', href: 'https://clarkngo.github.io/garden/', added: '2027-01-02', cta: 'Explore the Graph' },
   { title: 'My Learning Notes',  desc: 'Personal learning notes and write-ups on tech topics.',    href: 'https://clarkngo.github.io/my-learning-notes/', added: '2025-10-29',  cta: 'View Notes' },
   { title: 'Thought Engine',    desc: 'Articles on AI infrastructure, agentic systems, higher education, and the architecture underneath them.', href: 'https://clarkngo.github.io/thought-engine/', added: '2026-10-21', cta: 'Read Articles' },
   { title: 'Paper Explained',    desc: 'Explaining complex research papers in plain language.',     href: 'https://clarkngo.github.io/paper-explained/', added: '2025-10-14',     cta: 'View Project' },
